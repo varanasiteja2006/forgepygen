@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+forgepygen/__init__.py
+forgepygen/cli.py
+forgepygen/generator.py
+forgepygen/llm.py
+forgepygen/parser.py
+forgepygen.egg-info/PKG-INFO
+forgepygen.egg-info/SOURCES.txt
+forgepygen.egg-info/dependency_links.txt
+forgepygen.egg-info/requires.txt
+forgepygen.egg-info/top_level.txt
